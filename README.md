@@ -64,12 +64,11 @@ stack-based-calculator-java/
 Ensure that **Java JDK 17 or later** is installed and available in the system PATH.  
 Navigate to the `src` directory, compile the program, and run it using the following commands:
 
-```bash
 cd src
 javac SimpleCalculator.java
 java SimpleCalculator
 
-🧮 How the Calculator Works
+## 🧮 How the Calculator Works
 
 Enter a number and press = to push it onto the stack
 Enter another number and press =
@@ -77,7 +76,7 @@ Enter an operator (+, -, *, /) and press =
 The calculator pops the top two values from the stack, applies the operation, and pushes the result back onto the stack
 This approach reflects stack-based computation, not traditional infix expression evaluation.
 
-🎓 Learning Outcomes
+## 🎓 Learning Outcomes
 
 Practical understanding of the Stack data structure
 Implementation of stack operations in a real-world use case
@@ -85,12 +84,12 @@ Event-driven programming using Java Swing
 Handling user input and runtime exceptions
 Visualizing stack behavior through a GUI application
 
-📌 Academic Note
+## 📌 Academic Note
 
 This project was developed as an individual Data Structures course project during the third semester.
 The objective was to apply stack concepts in an interactive and visual manner rather than building a production-level calculator.
 
-👤 Author
+## 👤 Author
 
 Avishka Jindal
 B.Tech (Artificial Intelligence & Machine Learning)
